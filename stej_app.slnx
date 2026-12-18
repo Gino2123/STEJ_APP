@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Stej.Core/Stej.Core.csproj" />
+    <Project Path="src/Stej.Web/Stej.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Stej.Tests/Stej.Tests.csproj" />
+  </Folder>
+</Solution>
